@@ -1,0 +1,10 @@
+# Fichiers lourds ou binaires
+*.iso
+*.vmdk
+*.vmem
+*.log
+*.msi
+*.exe
+# Notes internes et visuels LinkedIn (hors dépôt)
+captures/linkedin/
+captures/A-CAPTURER.md
